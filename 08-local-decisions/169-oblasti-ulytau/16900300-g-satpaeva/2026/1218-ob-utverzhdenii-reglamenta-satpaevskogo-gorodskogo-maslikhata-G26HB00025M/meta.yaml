@@ -1,0 +1,26 @@
+key: G26HB00025M
+akn: /akn/kz/act/2026-12-18/G26HB00025M
+act_code: '234053'
+requisite: Решение Сатпаевского городского маслихата области Ұлытау от 18 декабря 2026 года № 25
+title:
+  rus: Об утверждении Регламента Сатпаевского городского маслихата
+  kaz: Сәтбаев қалалық мәслихатының регламентін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕГЛ
+- РЕШ
+approved_on: 2026-12-18
+in_force_from: 2026-12-23
+approved_by:
+- '169003000002'
+versions:
+- date: 2026-12-18
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-18
+  rus: 2026-12-18
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234053/kaz/18.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234053/rus/18.12.2026
